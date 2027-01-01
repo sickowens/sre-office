@@ -14,13 +14,16 @@
     <table aria-label="Company information">
       <tbody>
         <tr><th scope="row">Url</th><td><a id="url" href="https://sre-office.com/">https://sre-office.com/</a></td></tr>
-        <tr><th scope="row">Company</th><td id="company"></td></tr>
-        <tr><th scope="row">Company type</th><td id="company-type"></td></tr>
-        <tr><th scope="row">Address</th><td id="address"></td></tr>
+        <tr><th scope="row">Company</th><td>SRE Office</td></tr>
+        <tr><th scope="row">Company type</th><td>Boutique Creative &amp; E-Commerce Consultancy</td></tr>
+        <tr><th scope="row">Address</th><td>69-73 Ridley Road
+Hackney, London
+E8 2NP
+United Kingdom</td></tr>
         <tr><th scope="row">Instagram</th><td><a id="instagram" href="https://www.instagram.com/sreoffice/">https://www.instagram.com/sreoffice/</a></td></tr>
         <tr><th scope="row">Email</th><td><a id="email" href="mailto:info@sre-office.com">info@sre-office.com</a></td></tr>
-        <tr><th scope="row">Last updated</th><td id="last-updated"></td></tr>
-        <tr><th scope="row">Copyright</th><td id="copyright"></td></tr>
+        <tr><th scope="row">Last updated</th><td>2026/11/25 12:00 PM EST</td></tr>
+        <tr><th scope="row">Copyright</th><td>© 2026 SRE Office Ltd.</td></tr>
       </tbody>
     </table>
 
@@ -37,23 +40,25 @@
     </div>
     
   </main>
-  <!--
-  <div class="newsletter" aria-labelledby="newsletter-title">
+
+  <button id="newsletter-open" type="button" aria-controls="newsletter" aria-expanded="false" hidden>Sign up for updates</button>
+
+  <section id="newsletter" class="newsletter" aria-labelledby="newsletter-title" hidden>
     <div class="newsletter-wrapper">
-      <h1 id="newsletter-title">Sign up for updates</h1>
-      <form id="newsletter-form" method="post">
+      <div class="newsletter-heading">
+        <h1 id="newsletter-title">Sign up for updates</h1>
+      </div>
+      <form id="newsletter-form" method="post" data-company-id="UQwnAD" data-list-id="XRyBed">
         <div class="form-row">
-          <input id="newsletter-email" type="email" name="EMAIL" aria-label="Email address" placeholder="example@domain.com" autocomplete="email" required disabled>
-          <button id="subscribe" type="submit" disabled>subscribe</button>
+          <input id="newsletter-email" type="email" name="email" aria-label="Email address" aria-describedby="newsletter-consent" placeholder="example@domain.com" autocomplete="email" required>
+          <button type="submit">Subscribe</button>
         </div>
-        <p>
-          By sharing your email and subscribing, you agree to receive email communications from SRE Office Ltd. You may unsubscribe at any time.
-        </p>
-        <button>close</button>
+        <p id="newsletter-consent">By sharing your email and subscribing, you agree to receive email communications from SRE Office Ltd. You may unsubscribe at any time.</p>
       </form>
-      <a id="newsletter-link" hidden>subscribe</a>
+      <p id="newsletter-status" role="status"></p>
+      <button id="newsletter-close" class="newsletter-close" type="button" aria-label="Close signup">close</button>
     </div>
-  </div>
-  --->
+  </section>
+
 </body>
 </html>
