@@ -148,7 +148,7 @@ a:visited { color: #551a8b; }
   overflow-y: auto;
   width: 35rem;
   max-width: 100%;
-  padding: 2rem 1rem;
+  padding: 1rem 1rem;
   bottom: 0rem;
   right: 0rem;
 }
@@ -212,6 +212,9 @@ input, button {
 }
 
 @media (min-width: 740px) {
+  body {
+    align-items: flex-start;
+  }
   
 }
 
@@ -227,8 +230,4 @@ input, button {
   .newsletter {  
   }
 
-  body {
-    align-items: flex-start;
-  }
-  
 }
