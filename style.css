@@ -211,7 +211,7 @@ input, button {
 :focus-visible { 
 }
 
-@media (min-width: 740px) {
+@media (max-width: 740px) {
   body {
     align-items: flex-start;
   }
