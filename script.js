@@ -121,7 +121,7 @@ function initNewsletter() {
       if (form.contains(document.activeElement)) closeButton.focus();
       form.hidden = true;
       if (panel.hidden) setOpen(false);
-      status.textContent = "Thanks for signing up. If confirmation is required, check your inbox.";
+      status.textContent = "Thanks for signing up.";
     } catch {
       status.textContent = "We couldn’t submit your email. Please try again.";
     } finally {
